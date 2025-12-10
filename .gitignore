@@ -17,3 +17,4 @@ __pycache__/
 *.synctex.gz
 .DS_Store
 Thumbs.db
+data/TCGA_expression.gz
